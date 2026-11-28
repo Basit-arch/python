@@ -1,0 +1,10 @@
+Name6="Basit manzoor"
+print(Name6)
+full_address="idgah srinagar"
+print(full_address)
+courseDetails="IMBA"
+print(courseDetails)    
+MobileNumber="7051077966"
+print(MobileNumber)
+summary="I_am_actively_improving_my_skills"
+print(summary)

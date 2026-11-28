@@ -1,0 +1,6 @@
+name='basit manzoor'
+address='srinagar'
+course='IMBA'
+skills='Communication, Teamwork, Problem-solving and Adaptability'
+hobbies='Travelling, Playing Cricket, Listening to Music and Exploring New Things'
+print(name, address, course, skills, hobbies)

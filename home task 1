@@ -1,0 +1,8 @@
+name='BASIT MANZOOR'
+Skills='Communication, Teamwork, Problem-solving and Adaptability'
+Hobbies='Travelling, Playing Cricket, Listening to Music and Exploring New Things'
+print(name, Skills, Hobbies)
+print(name)
+print(Skills)
+print(Hobbies)
+

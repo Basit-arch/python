@@ -1,0 +1,31 @@
+my_details = """NAME= basit_manzoor; 
+ADDRESS= IDGAH SRINAGR;
+COURSES= data analysis;
+QAULIFICATION= IMBA;
+AGE=26;
+EMAIL= manzoorbasit007@gmail.com;
+PH.NO=7051077966;
+"""
+print(my_details)
+
+
+NAME="Basit manzoor"
+ADDRESS="IDGAH,ALI MASJID , SRINAGAR"
+COURSES= 'data analysis'
+QAULIFICATION= 'IMBA'
+AGE='27'
+EMAIL='manzoorbasit007@gmail.com'
+MOBILE='7051077966'
+
+print(f'''MY NAME IS {NAME};
+MY ADDRESS IS THIS {ADDRESS};
+I AM PERUSING THIS {COURSES};
+MY QUALIFICATION IS THIS {QAULIFICATION};
+MY AGE IS THIS {AGE};
+EMAIL IS THIS {EMAIL};
+CELL NUMBER IS THIS {MOBILE}''')
+
+
+
+ 
+               
